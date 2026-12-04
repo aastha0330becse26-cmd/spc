@@ -1,0 +1,34 @@
+/*
+To write a C program to add two distances in feet and inches using the concept of structures.
+  */
+#include <stdio.h>
+struct distance
+{
+    int feet;
+    int inch;
+};
+int main()
+{
+    struct distance d1, d2, sum;
+    printf("Enter first distance:\n");
+    printf("Enter feet: ");
+    scanf("%d", &d1.feet);
+    printf("Enter inches: ");
+    scanf("%d", &d1.inch);
+    printf("Enter second distance:\n");
+    printf("Enter feet: ");
+    scanf("%d", &d2.feet);
+    printf("Enter inches: ");
+    scanf("%d", &d2.inch);
+    sum.feet = d1.feet + d2.feet;
+    sum.inch = d1.inch + d2.inch;
+    if(sum.inch >= 12)
+    {
+        sum.feet = sum.feet + sum.inch / 12;
+        sum.inch = sum.inch % 12;
+    }
+    printf("Sum of distances = %d feet %d inches\n", sum.feet, sum.inch);
+    return 0;
+}
+
+
