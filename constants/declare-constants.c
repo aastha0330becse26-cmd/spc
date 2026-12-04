@@ -5,4 +5,5 @@ int main()
     printf ("%d",a);
     //a=20
     printf("%d",a);
+    
 }
